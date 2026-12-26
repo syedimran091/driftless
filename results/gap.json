@@ -1,0 +1,13 @@
+{
+  "machine": "4 x Intel(R) Xeon(R) Processor @ 2.10GHz, PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1), Node v22.24.0, synchronous_commit/fsync on/on",
+  "sequence": {
+    "writes": 4000,
+    "missed": 566,
+    "perSecond": 7306
+  },
+  "lock": {
+    "writes": 4000,
+    "missed": 0,
+    "perSecond": 2115
+  }
+}

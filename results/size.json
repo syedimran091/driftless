@@ -1,0 +1,35 @@
+{
+  "machine": "4 x Intel(R) Xeon(R) Processor @ 2.10GHz, PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1), Node v22.24.0, synchronous_commit/fsync on/on",
+  "sizes": [
+    {
+      "issues": 1000,
+      "downloadMs": 13,
+      "downloadMB": 0.4,
+      "openMs": 7.6,
+      "editP50": 0.006,
+      "editP99": 0.075,
+      "catchUpMs": 4.2,
+      "catchUpKB": 25.1
+    },
+    {
+      "issues": 10000,
+      "downloadMs": 37.6,
+      "downloadMB": 3.8,
+      "openMs": 58.1,
+      "editP50": 0.014,
+      "editP99": 0.389,
+      "catchUpMs": 2.9,
+      "catchUpKB": 27.7
+    },
+    {
+      "issues": 50000,
+      "downloadMs": 159.6,
+      "downloadMB": 19,
+      "openMs": 317.1,
+      "editP50": 0.081,
+      "editP99": 1.1,
+      "catchUpMs": 2.8,
+      "catchUpKB": 25.1
+    }
+  ]
+}

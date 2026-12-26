@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2024", "module": "NodeNext", "moduleResolution": "NodeNext",
+    "lib": ["ES2024", "DOM", "DOM.Iterable", "ESNext.AsyncIterable"], "jsx": "react-jsx",
+    "strict": true, "noUncheckedIndexedAccess": true, "noImplicitOverride": true,
+    "erasableSyntaxOnly": true, "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true, "noEmit": true, "skipLibCheck": true,
+    "types": ["node", "vite/client"]
+  },
+  "include": ["src", "test", "sim", "bench", "e2e", "scripts", "vite.config.ts"]
+}

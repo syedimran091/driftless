@@ -1,0 +1,22 @@
+{
+  "seeds": 500,
+  "steps": 200,
+  "first": 1,
+  "passed": 500,
+  "mutations": 25135,
+  "refused": 3347,
+  "events": {
+    "edit": 28515,
+    "crash": 1962,
+    "deliver": 56067,
+    "connection cut": 2999,
+    "timer": 3507,
+    "database stalls": 415,
+    "server restart": 1012,
+    "goes offline": 2041,
+    "edit then crash": 1491,
+    "log trimmed": 989,
+    "comes back": 918,
+    "database resumes": 84
+  }
+}

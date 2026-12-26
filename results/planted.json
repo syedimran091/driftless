@@ -1,0 +1,38 @@
+[
+  {
+    "bug": "no-dedupe",
+    "what": "The server applies a mutation again when the client resends it",
+    "seeds": 22,
+    "error": "seed 22: applied twice: {\"client_id\":\"w22-dev4\",\"mutation_id\":1}"
+  },
+  {
+    "bug": "forget-on-send",
+    "what": "The client forgets a mutation once it is sent, not once it is confirmed",
+    "seeds": 1,
+    "error": "seed 1: w1-dev0's w1-c13 flickered: acknowledged before it arrived"
+  },
+  {
+    "bug": "ack-early",
+    "what": "The confirmation travels ahead of the change it confirms",
+    "seeds": 3,
+    "error": "seed 3: w3-dev4's w3-c7 flickered: acknowledged before it arrived"
+  },
+  {
+    "bug": "split-packets",
+    "what": "One mutation arrives as two packets",
+    "seeds": 14,
+    "error": "seed 14: w14-dev1 drifted, after deliver."
+  },
+  {
+    "bug": "leak-after-removal",
+    "what": "A removed member keeps receiving the private team",
+    "seeds": 2,
+    "error": "seed 2: w2-dev2 drifted, at the end, memory."
+  },
+  {
+    "bug": "rows-first",
+    "what": "New rows are added before old log entries are replayed",
+    "seeds": 7,
+    "error": "seed 7: w7-dev3 drifted, at the end, memory."
+  }
+]

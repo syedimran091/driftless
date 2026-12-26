@@ -1,0 +1,22 @@
+{
+  "machine": "4 x Intel(R) Xeon(R) Processor @ 2.10GHz, PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1), Node v22.24.0, synchronous_commit/fsync on/on",
+  "count": 50,
+  "writers": 50,
+  "inFlight": 4,
+  "single": {
+    "perSecond": 428.75,
+    "confirmed": {
+      "p50": 470.05936999999994,
+      "p95": 494.2295879999997
+    },
+    "seen": null
+  },
+  "grouped": {
+    "perSecond": 1800,
+    "confirmed": {
+      "p50": 111.60263099999975,
+      "p95": 117.04074799999944
+    },
+    "seen": null
+  }
+}
